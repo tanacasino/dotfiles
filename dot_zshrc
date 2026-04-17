@@ -31,6 +31,12 @@ compinit
 
 
 #############################
+# Aliases
+#############################
+alias g='git'
+
+
+#############################
 # Key binding
 #############################
 bindkey '^[[Z' autosuggest-accept # shift+tab
