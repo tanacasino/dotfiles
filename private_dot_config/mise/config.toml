@@ -1,0 +1,8 @@
+[tools]
+"github:ViRb3/wgcf" = "latest"
+terraform = "1.13.1"
+"aqua:twpayne/chezmoi" = "latest"
+"aqua:rossmacarthur/sheldon" = "latest"
+"aqua:sharkdp/bat" = "latest"
+#"aqua:eza-community/eza" = "v0.23.4"
+

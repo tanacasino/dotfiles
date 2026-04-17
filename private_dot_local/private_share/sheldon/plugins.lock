@@ -1,0 +1,45 @@
+version = "0.8.5"
+home = "/Users/tanacasino"
+config_dir = "/Users/tanacasino/.config/sheldon"
+data_dir = "/Users/tanacasino/.local/share/sheldon"
+config_file = "/Users/tanacasino/.config/sheldon/plugins.toml"
+
+[[plugins]]
+name = "zsh-completions"
+source_dir = "/Users/tanacasino/.local/share/sheldon/repos/github.com/zsh-users/zsh-completions"
+files = ["/Users/tanacasino/.local/share/sheldon/repos/github.com/zsh-users/zsh-completions/zsh-completions.plugin.zsh"]
+apply = ["source"]
+
+[plugins.hooks]
+
+[[plugins]]
+name = "zsh-autosuggestions"
+source_dir = "/Users/tanacasino/.local/share/sheldon/repos/github.com/zsh-users/zsh-autosuggestions"
+files = ["/Users/tanacasino/.local/share/sheldon/repos/github.com/zsh-users/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh"]
+apply = ["source"]
+
+[plugins.hooks]
+
+[[plugins]]
+name = "fast-syntax-highlighting"
+source_dir = "/Users/tanacasino/.local/share/sheldon/repos/github.com/zdharma-continuum/fast-syntax-highlighting"
+files = ["/Users/tanacasino/.local/share/sheldon/repos/github.com/zdharma-continuum/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh"]
+apply = ["source"]
+
+[plugins.hooks]
+
+[[plugins]]
+name = "history-search-multi-word"
+source_dir = "/Users/tanacasino/.local/share/sheldon/repos/github.com/zdharma-continuum/history-search-multi-word"
+files = ["/Users/tanacasino/.local/share/sheldon/repos/github.com/zdharma-continuum/history-search-multi-word/history-search-multi-word.plugin.zsh"]
+apply = ["source"]
+
+[plugins.hooks]
+
+[templates]
+PATH = 'export PATH="{{ dir }}:$PATH"'
+path = 'path=( "{{ dir }}" $path )'
+fpath = 'fpath=( "{{ dir }}" $fpath )'
+source = """
+{{ hooks?.pre | nl }}{% for file in files %}source "{{ file }}"
+{% endfor %}{{ hooks?.post | nl }}"""

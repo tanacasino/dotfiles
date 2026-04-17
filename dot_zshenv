@@ -1,0 +1,5 @@
+# .zshenv
+if [[ -n "$CLAUDECODE" ]]; then
+  eval "$(mise activate zsh)"
+fi
+

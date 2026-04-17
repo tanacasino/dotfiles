@@ -1,13 +1,1 @@
-
-.vim/autoload/plug.vim.old
-
-.vim/.*
-.vim/backup/*~
-.vim/bundle/*
-.vim/plugged/*
-.vim/swap/*.sw*
-
-sbt/plugins/project
-sbt/plugins/target
-
-vendor
+.claude/

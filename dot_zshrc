@@ -1,0 +1,32 @@
+#############################
+# General
+#############################
+HISTFILE=~/.zsh_history
+export HISTSIZE=10000
+export SAVEHIST=100000
+
+autoload -U select-word-style
+select-word-style bash
+
+
+#############################
+# mise
+#############################
+eval "$(mise activate zsh)"
+
+
+#############################
+# sheldon
+#############################
+eval "$(sheldon source)"
+
+autoload -Uz compinit
+compinit
+
+
+#############################
+# Key binding
+#############################
+bindkey '^[[Z' autosuggest-accept # shift+tab
+
+
