@@ -16,6 +16,12 @@ eval "$(mise activate zsh)"
 
 
 #############################
+# starship
+#############################
+eval "$(starship init zsh)"
+
+
+#############################
 # sheldon
 #############################
 eval "$(sheldon source)"
