@@ -2,6 +2,8 @@
 typeset -U path
 path=("$HOME/.local/bin" $path)
 
+export EDITOR=nvim
+
 if [[ -n "$CLAUDECODE" ]]; then
   eval "$(mise activate zsh)"
 fi
