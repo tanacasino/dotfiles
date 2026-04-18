@@ -1,4 +1,7 @@
 # .zshenv
+typeset -U path
+path=("$HOME/.local/bin" $path)
+
 if [[ -n "$CLAUDECODE" ]]; then
   eval "$(mise activate zsh)"
 fi
