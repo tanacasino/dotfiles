@@ -27,6 +27,12 @@ eval "$(starship init zsh)"
 #############################
 eval "$(sheldon source)"
 
+
+#############################
+# zoxide
+#############################
+eval "$(zoxide init zsh)"
+
 autoload -Uz compinit
 compinit
 
