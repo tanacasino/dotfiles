@@ -29,6 +29,14 @@ eval "$(sheldon source)"
 
 
 #############################
+# fzf
+#############################
+eval "$(fzf --zsh)"
+export FZF_DEFAULT_COMMAND='rg --files --hidden --follow --glob "!.git"'
+export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border'
+
+
+#############################
 # zoxide
 #############################
 eval "$(zoxide init zsh)"
